@@ -12,7 +12,9 @@
 <img src="https://github.com/vmanvitha3/Mobile-CloudProgrammingICP/blob/master/Week7/Documentation/img0.PNG">
 
 
-**Calendar Screenshots: **
+
+**Calendar Screenshots:**
+
 
 *  **Current Date:**
 
