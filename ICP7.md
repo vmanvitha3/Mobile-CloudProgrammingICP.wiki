@@ -1,6 +1,7 @@
 ### ICE 7: Integrating Calendar to Android App
 
-### Source Code: <a href=”https://github.com/vmanvitha3/Mobile-CloudProgrammingICP/tree/master/Week7/Source/CalenderViewApplication”>Click here</a>
+### Source Code: 
+<a href=”https://github.com/vmanvitha3/Mobile-CloudProgrammingICP/tree/master/Week7/Source/CalenderViewApplication”>Click here</a>
 
 
 ***
